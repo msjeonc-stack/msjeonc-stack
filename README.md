@@ -18,14 +18,14 @@
 <h3>회원 정보가 없는 고객의 순이익은 6분의 1</h3>
 <b><a href="https://github.com/msjeonc-stack/reward-program-profit-leak">리워드 수익 누수</a></b> · 2026.09<br>
 카페 앱의 쿠폰 기록으로 리워드를 줘도 이익이 적게 남는 곳을 찾았다. 쿠폰 사용 1건당 순이익(중앙값)은 회원 정보를 등록한 고객이 12.03달러, 등록하지 않은 고객이 1.98달러였다.<br>
-<b>내가 한 일</b> 가설 검정, 분석 교차 검증, PPT 제작, 발표
+<b>내가 한 일</b> <mark>가설 검정, 분석 교차 검증</mark>, PPT 제작, 발표
 </td>
 <td width="50%" valign="top">
 <img src="assets/palace.png" width="100%" alt="정보를 더할 때마다 줄어드는 배치 비용">
 <h3>근무 인원을 잘못 정해 생기는 손실 42.8% 감소</h3>
 <b><a href="https://github.com/msjeonc-stack/palace-visitor-forecast-staffing">궁·능 관람객 예측</a></b> · 2026.10<br>
 궁과 왕릉 23곳의 관람객을 예측해 하루 근무 인원을 정했다. 손실은 사람이 모자라거나 남을 때의 비용을 가정해 계산했다.<br>
-<b>내가 한 일</b> 관람객 예측 모델링
+<b>내가 한 일</b> <mark>관람객 예측 모델링</mark>
 </td>
 </tr>
 <tr>
@@ -34,14 +34,14 @@
 <h3>먼저 지원할 상권 14건을 고르다</h3>
 <b><a href="https://github.com/msjeonc-stack/bigcontest2026-climate-risk-district">기후위기 취약상권</a></b> · 2026.10 빅콘테스트<br>
 서울 강남구와 춘천시의 상권 147곳에서 폭염과 호우의 위험이 크고 소비도 많이 줄어든 곳을 찾았다.<br>
-<b>내가 한 일</b> 날씨로 줄어든 소비를 추정하는 모델(LightGBM), 팀원 모형과 비교
+<b>내가 한 일</b> <mark>날씨로 줄어든 소비를 추정하는 모델(LightGBM)</mark>, 팀원 모형과 비교
 </td>
 <td width="50%" valign="top">
 <img src="assets/cx.png" width="100%" alt="학습 통화와 시험 통화의 시스템 업무 문의 비중">
 <h3>84.8%가 맞았지만 쓰지 않은 모델</h3>
 <b><a href="https://github.com/msjeonc-stack/cx-analysis-pipeline">콜센터 통화 분류</a></b> · 2026.11<br>
 상담 통화를 주제별로 나누는 모델을 만들었다. 다른 콜센터 데이터에서도 점수는 높았지만, 가장 많은 문의 유형이 시험에 빠져 있어 연구를 다시 설계했다.<br>
-<b>내가 한 일</b> 주제 분석(BERTopic), 분류 결과 확인, 보고서 최종본 제작, 추가 분석
+<b>내가 한 일</b> <mark>주제 분석(BERTopic)</mark>, 분류 결과 확인, 보고서 최종본 제작, 추가 분석
 </td>
 </tr>
 </table>
