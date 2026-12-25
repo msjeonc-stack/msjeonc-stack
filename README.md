@@ -18,7 +18,7 @@
 <h3>회원 정보가 없는 고객의 순이익은 6분의 1</h3>
 <b><a href="https://github.com/msjeonc-stack/reward-program-profit-leak">리워드 수익 누수</a></b> · 2026.09<br>
 카페 앱의 쿠폰 기록으로 리워드를 줘도 이익이 적게 남는 곳을 찾았다. 쿠폰 사용 1건당 순이익(중앙값)은 회원 정보를 등록한 고객이 12.03달러, 등록하지 않은 고객이 1.98달러였다.<br>
-<b>내가 한 일</b> <mark>가설 검정, 분석 교차 검증</mark>, PPT 제작, 발표
+<b>내가 한 일</b> <mark>가설 검정, 분석 교차 검증</mark>, 최종 PPT 제작, 발표
 </td>
 <td width="50%" valign="top">
 <img src="assets/palace.png" width="100%" alt="정보를 더할 때마다 줄어드는 배치 비용">
